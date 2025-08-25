@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio ของ พัฒนายุทธ นงค์นวล</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Prompt&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand text-white fw-bold" href="#">Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon bg-light"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">หน้าแรก</a></li>
+          <li class="nav-item"><a class="nav-link" href="#works">ผลงาน</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>พัฒนายุทธ นงค์นวล</h1>
+    <p>แฟ้มสะสมผลงาน | เพื่ออนาคตที่สดใส</p>
+    <a href="#works" class="btn btn-french mt-3">ชมผลงาน</a>
+  </div>
+
+  <!-- Works -->
+  <section id="works" class="container py-5">
+    <h2 class="section-title">ผลงานของฉัน</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card portfolio-item shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-calculator"></i> การแข่งขัน A-Math</h5>
+            <p class="card-text">เข้าร่วมการแข่งขัน A-Math แสดงทักษะการคิดวิเคราะห์ วางแผน และแก้ปัญหาทางคณิตศาสตร์</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card portfolio-item shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-journal-text"></i> โครงงานคณิตศาสตร์</h5>
+            <p class="card-text">ทำโครงงานคณิตศาสตร์ที่แสดงการเชื่อมโยงคณิตศาสตร์กับชีวิตประจำวันและการเรียนรู้เชิงลึก</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card portfolio-item shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-flask"></i> การแข่งขันตอบปัญหาวิทยาศาสตร์</h5>
+            <p class="card-text">เข้าร่วมการแข่งขันตอบปัญหาวิทยาศาสตร์ ฝึกทักษะการคิดเชิงวิเคราะห์และความเข้าใจในหลักการวิทยาศาสตร์</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container py-5">
+    <h2 class="section-title">ติดต่อฉัน</h2>
+    <form>
+      <div class="mb-3">
+        <label for="name" class="form-label">ชื่อของคุณ</label>
+        <input type="text" class="form-control" id="name" placeholder="กรอกชื่อ">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">อีเมล</label>
+        <input type="email" class="form-control" id="email" placeholder="กรอกอีเมล">
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">ข้อความ</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="พิมพ์ข้อความ"></textarea>
+      </div>
+      <button type="submit" class="btn btn-french">ส่งข้อความ</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 พัฒนายุทธ นงค์นวล | เด็ก69สู้ๆๆ</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
